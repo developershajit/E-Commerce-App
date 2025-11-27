@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+   android:background="@color/bg_color"
+    >
+
+    <LinearLayout
+        android:id="@+id/lay_lotte"
+        android:layout_width="0dp"
+        android:layout_height="250dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:orientation="vertical"
+        android:visibility="gone"
+        >
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/lotte"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:lottie_rawRes="@raw/cart"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true"/>
+
+
+    </LinearLayout>
+
+
+    <!-- =================== Design XML ConstraintLayout End =============================   -->
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cons_lay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="visible"
+
+        >
+
+<!-- ======================================== <<<<<<<<<<<=============>>>>>>>>>>>>>>>> ============================ -->
+
+        <!-- ===================✅All Design Wedgets GuideLine  End✅ =============================   -->
+
+ <!-- =================== GuideLine Horizontal Start✅ =============================   -->
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/gl_horizontal_start"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.055" />
+
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/gl_horizontal_end"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.1" />
+
+
+        <!-- =================== GuideLine Horizontal  End❎ =============================   -->
+
+<!-- ======================================== <<<<<<<<<<<=============>>>>>>>>>>>>>>>> ================================ -->
+
+     <!-- =================== GuideLine Vertical Start✅ =============================   -->
+
+        <!-- vertical Search view Guideline -->
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/gl_vertical_start"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.05" />
+
+
+        <!-- vertical Search view Guideline -->
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/gl_vertical_search_start"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.4" />
+
+        <!-- vertical Search view Guideline -->
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/gl_vertical_search_end"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.73" />
+
+        <!-- vertical Inbox Image Guideline -->
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/gl_vertical_inbox_start"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.85" />
+
+
+        <!-- vertical Inbox Image Guideline -->
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/gl_vertical_notification_end"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.95" />
+
+     <!-- =================== GuideLine Vertical  End❎ =============================   -->
+
+
+        <!-- ===================❎All Design Wedgets GuideLine  End❎ =============================   -->
+
+<!-- ======================================== <<<<<<<<<<<=============>>>>>>>>>>>>>>>> ================================ -->
+
+     <!-- ============================ XML All Wedgets Online Shope Design Start✅ ============================== -->
+
+
+
+
+            <TextView
+                android:id="@+id/textview"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintStart_toStartOf="@+id/gl_vertical_start"
+                app:layout_constraintEnd_toEndOf="@id/gl_vertical_search_start"
+                app:layout_constraintTop_toTopOf="@+id/gl_horizontal_start"
+                app:layout_constraintBottom_toBottomOf="@+id/gl_horizontal_end"
+                android:text="E-Commerce"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:gravity="fill_vertical"
+                android:textColor="@color/text_color"
+                android:elevation="@dimen/cardview_default_elevation"
+                android:background="#002BE832"
+
+                />
+
+
+
+
+        <SearchView
+            android:id="@+id/searchView"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintStart_toStartOf="@+id/gl_vertical_start"
+            app:layout_constraintEnd_toEndOf="@+id/gl_vertical_notification_end"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="@+id/gl_horizontal_start"
+            android:elevation="@dimen/cardview_default_elevation"
+            android:clickable="true"
+            android:queryHint="Search Here"
+            android:queryBackground="@color/bg_color"
+            android:foreground="?attr/selectableItemBackground"
+            android:layout_marginTop="8dp"
+            android:background="@color/bg_color"
+            android:iconifiedByDefault="false"
+            />
+
+
+        <ImageView
+            android:id="@+id/inbox"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintStart_toStartOf="@+id/gl_vertical_search_end"
+            app:layout_constraintEnd_toEndOf="@+id/gl_vertical_inbox_start"
+            app:layout_constraintTop_toTopOf="@+id/gl_horizontal_start"
+            app:layout_constraintBottom_toBottomOf="@+id/gl_horizontal_end"
+            android:src="@drawable/messages"
+            android:elevation="@dimen/cardview_default_elevation"
+            android:clickable="true"
+            android:foreground="?attr/selectableItemBackground"
+
+            />
+
+
+
+
+        <ImageView
+            android:id="@+id/notification"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintStart_toStartOf="@+id/gl_vertical_inbox_start"
+            app:layout_constraintEnd_toEndOf="@+id/gl_vertical_notification_end"
+            app:layout_constraintTop_toTopOf="@+id/gl_horizontal_start"
+            app:layout_constraintBottom_toBottomOf="@+id/gl_horizontal_end"
+            android:src="@drawable/notifications"
+            android:elevation="@dimen/cardview_default_elevation"
+            android:clickable="true"
+            android:foreground="?attr/selectableItemBackground"
+
+            />
+
+
+        <com.agrawalsuneet.dotsloader.loaders.LazyLoader
+            android:id="@+id/lazy_progressber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/gl_horizontal_end"
+            android:gravity="center"
+            app:lazyloader_animDur="30"
+            app:lazyloader_dotsDist="40dp"
+            app:lazyloader_dotsRadius="14dp"
+            app:lazyloader_firstDelayDur="50"
+            app:lazyloader_firstDotColor="@color/pink"
+            app:lazyloader_interpolator="@android:anim/decelerate_interpolator"
+            app:lazyloader_secondDelayDur="100"
+            app:lazyloader_secondDotColor="@color/yellow"
+            app:lazyloader_thirdDotColor="@color/lightGreen" />
+
+
+
+
+
+        <GridView
+            android:id="@+id/gridView"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/gl_horizontal_end"
+            app:layout_constraintBottom_toTopOf="@+id/bottomnavigation"
+            android:numColumns="2"
+            android:layout_marginTop="10dp"
+            android:listSelector="#00000000"
+
+
+            />
+
+
+        <!-- ============================ XML All Wedgets Online Shope Design End❎ ============================== -->
+
+
+
+        <!-- =================== <<<<<<<<<<<=============>>>>>>>>>>>>>>>> =============================   -->
+
+        <!-- =================== XML Meow Bottom Navigation Start ✅ =============================   -->
+
+        <com.nafis.bottomnavigation.NafisBottomNavigation
+            android:id="@+id/bottomnavigation"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:mbn_backgroundBottomColor="@color/bottom_navigation_color"
+            app:mbn_circleColor="@color/lightGreen"
+            app:mbn_countBackgroundColor="#ED0202"
+            app:mbn_countTextColor="@color/text_color"
+            app:mbn_countTypeface="fonts/SourceSansPro-Regular.ttf"
+            app:mbn_defaultIconColor="@color/text_color"
+            app:mbn_hasAnimation="true"
+            app:mbn_rippleColor="#2f424242"
+            app:mbn_selectedIconColor="#009688"
+            app:mbn_shadowColor="#0025F12B"
+           />
+
+        <!-- =================== XML Meow Bottom Navigation End ❎ =============================   -->
+
+        <!-- =================== <<<<<<<<<<<=============>>>>>>>>>>>>>>>> =============================   -->
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <!-- =================== Design XML ConstraintLayout End =============================   -->
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

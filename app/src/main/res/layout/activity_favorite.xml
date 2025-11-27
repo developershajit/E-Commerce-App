@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".FavoriteActivity"
+    android:orientation="vertical"
+    android:background="#C7FFF3">
+
+
+
+
+      <LinearLayout
+          android:id="@+id/lay_bannerAd"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:orientation="vertical"
+          >
+
+
+
+      </LinearLayout>
+
+
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            >
+
+            <LinearLayout
+                android:id="@+id/favorite_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+
+
+                >
+
+
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    <!-- BottomNavigation XML Code Start✅ -->
+
+    <com.nafis.bottomnavigation.NafisBottomNavigation
+        android:id="@+id/bottomnavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:mbn_backgroundBottomColor="@color/Fav_bottom_navigation_color"
+        app:mbn_circleColor="@color/lightGreen"
+        app:mbn_countBackgroundColor="#ED0202"
+        app:mbn_countTextColor="@color/text_color"
+        app:mbn_countTypeface="fonts/SourceSansPro-Regular.ttf"
+        app:mbn_defaultIconColor="@color/text_color"
+        app:mbn_hasAnimation="true"
+        app:mbn_rippleColor="#2f424242"
+        app:mbn_selectedIconColor="#009688"
+        app:mbn_shadowColor="#0025F12B"
+        />
+
+    <!-- BottomNavigation XML Code End❎ -->
+
+
+    </LinearLayout>
+
+
+

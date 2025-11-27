@@ -1,0 +1,8 @@
+<resources>
+
+    <string name="app_name">E-Commerce</string>
+    <string name="interstitial_ad_id">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="banner_ad_id">ca-app-pub-3940256099942544/9214589741</string>
+
+
+</resources>

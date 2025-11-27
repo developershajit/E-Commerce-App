@@ -1,0 +1,65 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+android {
+    namespace 'com.arman.e_commerce'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.arman.e_commerce"
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    buildFeatures {
+        dataBinding true
+    }
+
+}
+
+dependencies {
+
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity
+    implementation libs.constraintlayout
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+
+    // meow Library in Android Bottom Navigation\
+    implementation 'com.github.Foysalofficial:NafisBottomNav:5.0'
+    // ImageSlider Library in Android
+    implementation 'com.github.denzcoskun:ImageSlideshow:0.1.2'
+    // Volley Library in Android
+    implementation 'com.android.volley:volley:1.2.1'
+    // Image Loader Library in Android
+    implementation 'com.github.bumptech.glide:glide:5.0.5'
+    // Neumorphim XML Design Library in Android
+    implementation 'com.github.fornewid:neumorphism:0.3.2'
+    // DotLoader Pack Library in Android
+    implementation 'com.github.agrawalsuneet:DotLoadersPack-Android:1.4.2'
+    // Admob Ads Library in Android
+    implementation 'com.google.android.gms:play-services-ads:24.7.0'
+    // lottiAnimation Library in Android
+    implementation 'com.airbnb.android:lottie:6.7.1'
+
+
+
+}
